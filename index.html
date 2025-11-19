@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页 | 您的名字</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入 Google Fonts 字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Dr. Xin Cui</a>
+            <ul class="nav-links">
+                <li><a href="#home">主页</a></li>
+                <li><a href="#research">研究方向</a></li>
+                <li><a href="#news">新闻中心</a></li>
+                <li><a href="#publications">论文发表</a></li>
+                <li><a href="#team">课题组成员</a></li>
+                <li><a href="#contact">联系方式</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. 主页 / Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1>探索未知，<br>致力创新。</h1>
+                <p class="subtitle">这里是您的职称（例如：XX大学 教授 / 博士生导师）</p>
+                <p class="intro">简短的个人介绍放在这里。致力于人工智能、生物医学或您的专业领域的研究。Welcome to my personal website.</p>
+                <a href="#contact" class="btn-primary">与我联系</a>
+            </div>
+            <div class="hero-image">
+                <!-- 请替换为您的个人照片 -->
+                <img src="https://via.placeholder.com/500x600" alt="Profile Photo">
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. 研究方向 -->
+    <section id="research" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">研究方向</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>方向一：核心理论</h3>
+                    <p>描述您的第一个研究方向。这里可以简要介绍该领域的背景、挑战以及您的解决方案。</p>
+                </div>
+                <div class="card">
+                    <h3>方向二：应用实践</h3>
+                    <p>描述您的第二个研究方向。重点在于技术落地、实验验证或具体的应用场景。</p>
+                </div>
+                <div class="card">
+                    <h3>方向三：交叉学科</h3>
+                    <p>描述您的第三个研究方向。展示跨学科的创新点和未来的探索潜力。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 新闻中心 -->
+    <section id="news" class="section">
+        <div class="container">
+            <h2 class="section-title">新闻中心</h2>
+            <div class="news-list">
+                <div class="news-item">
+                    <span class="date">2023.10.24</span>
+                    <p>祝贺课题组论文被顶会 CVPR 2024 接收。</p>
+                </div>
+                <div class="news-item">
+                    <span class="date">2023.09.15</span>
+                    <p>欢迎三位新博士生加入课题组。</p>
+                </div>
+                <div class="news-item">
+                    <span class="date">2023.08.01</span>
+                    <p>受邀参加国际学术研讨会并做主题报告。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 论文发表 -->
+    <section id="publications" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">论文发表</h2>
+            <div class="pub-list">
+                <div class="pub-item">
+                    <p class="pub-title"><strong>Paper Title One: A Breakthrough in Research</strong></p>
+                    <p class="pub-authors">Author A, <strong>Xin Cui</strong>, Author C.</p>
+                    <p class="pub-journal"><em>Journal of High Impact</em>, 2023. [PDF] [Code]</p>
+                </div>
+                <div class="pub-item">
+                    <p class="pub-title"><strong>Paper Title Two: Another Significant Study</strong></p>
+                    <p class="pub-authors">Author D, Author E, <strong>Xin Cui</strong>.</p>
+                    <p class="pub-journal"><em>International Conference on Science</em>, 2022. [PDF] [Code]</p>
+                </div>
+                <!-- 添加更多论文 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 课题组成员 -->
+    <section id="team" class="section">
+        <div class="container">
+            <h2 class="section-title">课题组成员</h2>
+            <div class="grid-4">
+                <!-- 成员 1 -->
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/150" alt="Member 1">
+                    <h4>张三</h4>
+                    <p>博士后</p>
+                </div>
+                <!-- 成员 2 -->
+                <div class="team-member">
+                    <img src="https://via.placeholder.com/150" alt="Member 2">
+                    <h4>李四</h4>
+                    <p>博士生</p>
+                </div>
+                 <!-- 成员 3 -->
+                 <div class="team-member">
+                    <img src="https://via.placeholder.com/150" alt="Member 3">
+                    <h4>王五</h4>
+                    <p>硕士生</p>
+                </div>
+                 <!-- 成员 4 -->
+                 <div class="team-member">
+                    <img src="https://via.placeholder.com/150" alt="Member 4">
+                    <h4>赵六</h4>
+                    <p>访问学者</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 联系方式 -->
+    <section id="contact" class="section footer-section">
+        <div class="container">
+            <h2 class="section-title text-white">联系方式</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p><strong>邮箱：</strong> email@university.edu.cn</p>
+                    <p><strong>地址：</strong> 北京市海淀区XX路XX号 XX大楼 101室</p>
+                    <p><strong>电话：</strong> +86 10 1234 5678</p>
+                </div>
+                <div class="contact-social">
+                    <a href="#">Google Scholar</a>
+                    <a href="#">ResearchGate</a>
+                    <a href="#">Github</a>
+                </div>
+            </div>
+            <footer class="footer">
+                <p>&copy; 2025 Xin Cui. All Rights Reserved.</p>
+            </footer>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
